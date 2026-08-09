@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /*.json$
+Disallow: /__next/
+
+Sitemap: https://hetnic.vercel.com/sitemap.xml

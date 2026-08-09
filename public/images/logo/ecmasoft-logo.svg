@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" role="img" aria-label="Ecma Soft">
+  <defs>
+    <linearGradient id="ecmaFace" x1="12" y1="8" x2="58" y2="72" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="0.55" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="ecmaRight" x1="48" y1="16" x2="72" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </linearGradient>
+    <linearGradient id="ecmaTop" x1="20" y1="4" x2="60" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 6L66 21V51L40 66L14 51V21L40 6Z" fill="url(#ecmaFace)"/>
+  <path d="M66 21L40 6V66L66 51V21Z" fill="url(#ecmaRight)" opacity="0.55"/>
+  <path d="M14 21L40 6L66 21L40 30L14 21Z" fill="url(#ecmaTop)" opacity="0.45"/>
+  <path d="M26 26H52V32.5H33.5V35.5H48V42H33.5V45H52V51.5H26V26Z" fill="#ffffff" fill-opacity="0.96"/>
+</svg>
